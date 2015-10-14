@@ -3,4 +3,5 @@ Default tasks of Odyssey source code.
 ![test](http://www.asiaa.sinica.edu.tw/~hypu/task1.png)
 ###Task 2
 ![test](http://www.asiaa.sinica.edu.tw/~hypu/task2.png)
+<\br>
 By using GPU parallel computation via CUDA, the images are compute Grid by Grid, as illustrated in the following figure.
