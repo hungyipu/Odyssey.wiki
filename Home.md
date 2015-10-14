@@ -1,3 +1,5 @@
 Welcome to the Odyssey wiki!
 
-![test](http://i1.wp.com/www.universetoday.com/wp-content/uploads/2014/11/BBHmerger1.png)
+![test](http://www.asiaa.sinica.edu.tw/~hypu/task1.png)
+
+![test](http://www.asiaa.sinica.edu.tw/~hypu/task2.png)
