@@ -1,2 +1,2 @@
-![test](https://zh.wikipedia.org/wiki/%E9%BB%91%E6%B4%9E#/media/File:BH_LMC.png)
+![test](http://www.desktopwallpapers4.me/space/black-hole-13390/)
 Welcome to the Odyssey wiki!
