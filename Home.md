@@ -1,2 +1,2 @@
-![test](http://www.desktopwallpapers4.me/space/black-hole-13390/)
+![test](http://i1.wp.com/www.universetoday.com/wp-content/uploads/2014/11/BBHmerger1.png)
 Welcome to the Odyssey wiki!
