@@ -1,3 +1,4 @@
 ### How Odyssey work
-By using GPU parallel computation via CUDA, the images are compute Grid by Grid by using *for-loop*, as illustrated in the following figure.
+Using a mapping of one CUDA thread to one pixel, the method of parallel computation done by CUDA can be illustrated
+in the following figure: the images are compute Grid by Grid by using a *for-loop*. 
 ![test](http://www.asiaa.sinica.edu.tw/~hypu/work.png)
