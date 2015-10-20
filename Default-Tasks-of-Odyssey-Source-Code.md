@@ -4,6 +4,7 @@ Computation result of the default tasks of Odyssey source code:
 ### Task 2
 ![test](http://www.asiaa.sinica.edu.tw/~hypu/task2.png)
 
-![alt text](http://www.asiaa.sinica.edu.tw/~hypu/logo_asiaa.png  "Logo Title Text 1")
-![alt text](http://www.asiaa.sinica.edu.tw/~hypu/logo_yonsei.jpg  "Logo Title Text 1")
+![alt text](http://www.asiaa.sinica.edu.tw/~hypu/logo_asiaa.png  "")
+![alt text](http://www.asiaa.sinica.edu.tw/~hypu/logo_yonsei.jpg  "")
+![alt text](http://www.asiaa.sinica.edu.tw/~hypu/logo_GU.gif  "")
 
